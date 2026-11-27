@@ -1,0 +1,9 @@
+:root { color-scheme: light dark; --accent: #1f6f5c; }
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6;
+       max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+h1 { font-size: 1.8rem; margin-bottom: .25rem; }
+h2 { font-size: 1.25rem; margin-top: 2rem; }
+nav a, a { color: var(--accent); }
+@media (prefers-color-scheme: dark) { :root { --accent: #7fd1b9; } }
+.meta { opacity: .75; margin-top: 0; }
+hr { margin: 3rem 0; border: none; border-top: 1px solid currentColor; opacity: .2; }
